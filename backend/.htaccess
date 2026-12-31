@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+
+# Pass Authorization header to PHP under Apache CGI/FastCGI/mod_php
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

@@ -1,0 +1,69 @@
+/* ============================================================================
+   UniBite Design System Tokens
+   Warm Cream/White Surfaces · Deep Forest Green Primary · Warm Orange Accent
+   ============================================================================ */
+
+:root {
+  /* Brand Colors */
+  --green-950: #0c2319;
+  --green-900: #143627;
+  --green-800: #1c4a36;
+  --green-700: #256147;
+  --green-600: #2f7a59;
+  --green-100: #e6f2ec;
+  --green-50: #f2f8f5;
+
+  --orange-600: #d45815;
+  --orange-500: #ea6a24;
+  --orange-400: #f48547;
+  --orange-100: #fdece2;
+  --orange-50: #fff6f1;
+
+  /* Surfaces & Neutrals */
+  --cream-50: #fdfbf7;
+  --cream-100: #f8f4ec;
+  --cream-200: #efe8dc;
+  --surface: #ffffff;
+  --border: #e6dfd3;
+  --border-strong: #d5cbb9;
+
+  /* Text */
+  --text-900: #17231d;
+  --text-700: #384940;
+  --text-500: #63736a;
+  --text-400: #87968e;
+
+  /* Semantic Status Colors */
+  --status-pending-bg: #fef5e7;
+  --status-pending-text: #b76e00;
+  --status-confirmed-bg: #e8f3fe;
+  --status-confirmed-text: #145ca8;
+  --status-preparing-bg: #fdece2;
+  --status-preparing-text: #c94e0d;
+  --status-ready-bg: #e4f7ec;
+  --status-ready-text: #157347;
+  --status-completed-bg: #eef2f0;
+  --status-completed-text: #2e4c3d;
+  --status-cancelled-bg: #fdeaea;
+  --status-cancelled-text: #b92b2b;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 36, 26, 0.05);
+  --shadow-sm: 0 4px 12px rgba(15, 36, 26, 0.06);
+  --shadow-md: 0 10px 28px rgba(15, 36, 26, 0.08);
+  --shadow-lg: 0 20px 48px rgba(15, 36, 26, 0.12);
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
